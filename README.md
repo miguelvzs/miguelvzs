@@ -108,6 +108,18 @@ Personal finance in pt-BR: transactions, budgets, goals, investments and OFX/CSV
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+**Studoo** <sub>· in specification · private</sub><br/>
+Learn any subject fast with AI, the way Duolingo teaches a language: describe what you want to learn, get a learning plan, then short lessons with an exercise right after and visible progress. It started with my own routine of work and classes with exams coming up, and its first use will be a private web MVP for those exams. Today it is product docs, specs and brand; the app comes next.<br/>
+<sub>Candidate stack: Expo · Next.js · Prisma · PostgreSQL · Zod</sub>
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 <sub>Also: [site-crie](https://github.com/miguelvzs/site-crie) · [news card generator](https://noticiaskss.vercel.app) · [portfolio](https://github.com/miguelvzs/portfolio)</sub>
