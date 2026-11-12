@@ -111,7 +111,7 @@ Personal finance in pt-BR: transactions, budgets, goals, investments and OFX/CSV
 <tr>
 <td width="50%" valign="top">
 
-**Studoo** <sub>· in specification · private</sub><br/>
+**Studoo** <sub>· in specification · built with the Ponto e Vírgula team · private</sub><br/>
 Learn any subject fast with AI, the way Duolingo teaches a language: describe what you want to learn, get a learning plan, then short lessons with an exercise right after and visible progress. It started with my own routine of work and classes with exams coming up, and its first use will be a private web MVP for those exams. Today it is product docs, specs and brand; the app comes next.<br/>
 <sub>Candidate stack: Expo · Next.js · Prisma · PostgreSQL · Zod</sub>
 
