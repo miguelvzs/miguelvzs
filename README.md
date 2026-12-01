@@ -2,7 +2,7 @@
 
 <img src="assets/banner-readme.png" width="100%" alt="Miguel Vaz: full stack developer and AI engineering"/>
 
-<a href="https://miguelvaz.vercel.app"><img src="https://img.shields.io/badge/portfolio-0a2541?style=for-the-badge&logo=vercel&logoColor=cfe2fa" alt="Portfolio"/></a>
+<a href="https://miguelvaz.io"><img src="https://img.shields.io/badge/portfolio-0a2541?style=for-the-badge&logo=vercel&logoColor=cfe2fa" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/miguelvzs"><img src="https://img.shields.io/badge/linkedin-0a2541?style=for-the-badge&logo=linkedin&logoColor=cfe2fa" alt="LinkedIn"/></a>
 <a href="mailto:miguelsouza7970@gmail.com"><img src="https://img.shields.io/badge/email-0a2541?style=for-the-badge&logo=gmail&logoColor=cfe2fa" alt="Email"/></a>
 
